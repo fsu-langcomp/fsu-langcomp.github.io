@@ -16,7 +16,7 @@ the links are a first draft for Tommie's review.
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
-| `assets/people/` | Photographs for the People tiles, one per person (`first-last.jpg`); not under the site's licences; kept out of git until final (step 10) |
+| `assets/people/` | Photographs for People, one per person (`first-last.jpg`), and the preview's placeholder avatars (`placeholder-NN.jpg`, never to go live); not under the site's licences; kept out of git until final (step 10) |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
@@ -58,11 +58,14 @@ State University" and the "led by" byline was dropped, as Tommie now appears as 
 headings are larger (then larger again the same day: 1rem on phones, 1.1875rem from 900 px, in the darker grey); People is two groups of tiles, Members and "Former members, collaborators, and
 friends", and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
 
-Photographs, later the same day (Tommie: most lab sites show them, and everyone is keen): one per person, on
-the model of the PULSE Lab's team page (<https://pulse.sc.fsu.edu/team/>), a small photograph beside the name,
-with the role and the years on the tile's top line. Ours is a circle (as on tjuzek.com), 4.5rem, 5rem from
-900 px. A tile without a photograph shows the name alone. This replaces the earlier plan of no photographs at
-launch.
+Photographs, later the same day (Tommie: most lab sites show them, and everyone is keen): one per person. This
+replaces the earlier plan of no photographs at launch. The model is the GUCL people page
+(<https://gucl.georgetown.edu/>), chosen by Tommie over the PULSE Lab's team page
+(<https://pulse.sc.fsu.edu/team/>): a round photograph beside the text, then the name, the role with the
+years, and a line on the work, with no boxes. The circle is 5.5rem, 6.5rem from 900 px. There is one person per
+row on phones and tablets, two on laptops and three on wide desktops. On phones the years go on their own line.
+An entry without an image still works (the UW NLP people page, names only, is the reference for that). The
+three other entries show placeholder avatars for now (see step 10).
 
 ## Wording rules
 
@@ -98,6 +101,12 @@ to an audience by name.
     JSON-LD `ImageObject` travel with it, and her permission should cover this site too. Until that is settled,
     `assets/people/` is kept out of git through `.git/info/exclude`: remove that line when the photographs are
     final, then commit them.
+    **Placeholders never go live.** `placeholder-01.jpg` to `placeholder-16.jpg` are cropped from an avatar
+    sheet Tommie supplied (19 December 2026, numbered in reading order, row by row). They imitate Nintendo's Mii
+    characters, and on a live page they would read as pictures of the people named. They carry `alt=""`. They
+    were assigned without trying to match anyone (Alyssa 16, Bryce 7, Riley 11); Tommie may swap them by
+    number. Before launch, every placeholder is replaced by a real photograph or removed, so that the name
+    stands alone.
 
 ## Licence
 
