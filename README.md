@@ -86,6 +86,19 @@ that the lab is the home of computational linguistics at FSU: Modern Languages a
 master's track. Work outside the two directions enters Research or People once it exists; a student's topic is
 named only with their agreement.
 
+## Relation to tjuzek.com
+
+Agreed 19 December 2026 (Tommie): the PhD page, <https://tjuzek.com/phd/>, stays on tjuzek.com and holds every
+fact about doing a PhD with Tommie: whether there is an opening, the funding deadline, fit, funding,
+eligibility, and how to write. An applicant applies to the programme and finds an advisor, so the page speaks in
+his voice, and it moves with him, which this hostname would not. This site shows the group a student would join
+and every way in. It gives the PhD one line and a link, without a date, so that the September refresh of the
+PhD page is the only one needed, and Contact sends PhD enquiries to the PhD page. Facts that change live in one
+place; the rest agrees across the two sites (the programme's name; "language is the object of study"). If the
+site goes live before 15 January 2027, for instance at `fsu-langcomp.github.io`, the deadline may stand on the
+PhD line until then. The lab's structured data carries `"@id": "https://langcomp.sc.fsu.edu/#lab"` for
+tjuzek.com to point to; the cross-links are step 8 below.
+
 ## Wording rules
 
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
@@ -111,7 +124,22 @@ to an audience by name.
    page links to it.
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
    tjuzek.com; awaiting Tommie's confirmation.
-8. Cross-link from tjuzek.com (home, the PhD page, `llms.txt`) and from the department's page.
+8. Cross-link with tjuzek.com at launch, not before (until then the links would be dead); each push to
+   tjuzek.com needs Tommie's OK. Agreed 19 December 2026 (see "Relation to tjuzek.com"):
+   - `phd/index.html`: one linked line, "PhD students join my group, the Language and Computation Lab", for
+     instance after "In my group, language is the object of study"; the note "Already at FSU?" points to
+     `https://langcomp.sc.fsu.edu/#study` (it now points to `teaching.html#students`); the page's structured
+     data names the lab under `mentions` (the `@id` above, with the name and the address).
+   - `teaching.html#students`: keep the mentoring statement and point to `https://langcomp.sc.fsu.edu/#study`
+     for the ways in.
+   - `index.html`: a link to the lab beside FSU Profile, GitHub, and AI Word Explorer, and the lab named in the
+     first paragraph; the Person entry lists the lab under `affiliation` (the `@id`, with the name and the
+     address).
+   - `llms.txt`: the lab's address in the sentence that already names the lab.
+   - The CV (`general-resources/juzek-cv.tex`) and the department's pages list the lab.
+   - Optional, Tommie's call (raised 19 December 2026): the PhD page's first sentence speaks only of the current
+     line ("If you want to find out where model language behaviour comes from"); half a sentence could carry
+     the broad church, which its "In short" box and its section on fit already state.
 9. When the podcast launches, add it under "Around the lab" (a comment marks the place).
 10. Photographs: one per person, each sent or approved by that person for this site. Crop square, at least
     320 px (640 px is better), save as `assets/people/<first-last>.jpg`, and add it to the tile (the comment in
