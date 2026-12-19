@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Language and Computation Lab">
+  <rect width="64" height="64" rx="12" fill="#f6f3ec"/>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M8 24 C 18 10, 28 38, 38 24 S 52 14, 56 22" stroke="#8a80c4"/>
+    <path d="M8 34 C 18 20, 28 48, 38 34 S 52 24, 56 32" stroke="#b8964a"/>
+    <path d="M8 44 C 18 30, 28 58, 38 44 S 52 34, 56 42" stroke="#7b97d2"/>
+  </g>
+</svg>

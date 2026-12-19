@@ -1,0 +1,90 @@
+# Language and Computation Lab: website
+
+Source of the lab website, to be served at <https://langcomp.sc.fsu.edu/> from the GitHub organisation
+[`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
+Florida State University and is led by Thomas Stephan (Tommie) Juzek.
+
+**Status: private prototype, 24 November 2026.** Not pushed, not live, not indexed. The wording, the names and
+the links are a first draft for Tommie's review.
+
+## What is here
+
+| File | What it is |
+|---|---|
+| `index.html` | The whole site: one page with the sections About, Research, People, Selected work, Study with us, Around the lab, Contact |
+| `assets/style.css` | The style: Newsreader and Inter, hairlines, one gold accent, light mode only |
+| `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
+| `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
+| `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
+| `favicon.svg` | The icon |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+
+There is no build step. Edit the HTML and reload.
+
+## Preview
+
+Open `index.html` in a browser, or serve the folder:
+
+    python3 -m http.server 8777 --bind 127.0.0.1
+
+and open <http://127.0.0.1:8777/>. Stop the server with Ctrl-C.
+
+## Design
+
+Modest, in the style of the pages for the talk *What Is Left to Write?* (1 October 2026), in light mode
+(Tommie, 24 November 2026). The talk's warm white is the ground here and its black is the text; the gold is
+darkened where it carries text so that it passes WCAG AA on the paper ground. Text colours were checked for
+contrast: ink 16.9, secondary 9.6, tertiary 5.2, gold 5.4 to 1.
+
+The layout is one column that fills the window at every width (Tommie, 24 November 2026: use the horizontal
+space, one column, the title across the full width, no cards under the masthead). There are no layout
+breakpoints to maintain: the gutter is 5% of the window (20 to 96 px), and the page stops growing at 1920 px.
+Sizes are in rem, and the root size rises from 16 px at a 1000 px window to 20 px at 1920 px, so a wide window
+gets larger type as well as longer lines. The title is fitted to the column: two lines on phones, one line from
+640 px. The stylesheet sizes it from the measured width of the text, and `assets/fit.js` makes the fit exact.
+Known cost: at full width a line of body text runs to about 165 characters; if that reads badly, give
+`.prose p` a `max-width` in `ch`. A multi-column version (label rail, split masthead, two or three columns) was
+tried the same day and dropped. Checked at 390, 700, 1024, 1280, 1536, and 1920 px.
+
+## Wording rules
+
+The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
+register is hedged: an association has been measured, causality has not been established. For model behaviour,
+use "model language behaviour" and "misalignment"; preference training "tilts". Do not add sections addressed
+to an audience by name.
+
+## Before launch
+
+1. Tommie reviews the wording, above all the tagline, the About paragraphs and the two research directions.
+2. Everything tagged `pending` in `index.html` is settled. People: settled on 19 December 2026; keep each person
+   under the heading they agreed to (Tommie's planning notes hold the details). Still open: whether the
+   FLAIRS-38 paper is listed (it is not on tjuzek.com, and its one-line description here is taken from the title
+   alone).
+3. Remove the `.proto` note and the `.pending` tags; change `robots` to `index, follow`.
+4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
+   hostname.
+5. Confirm the serving mechanism with Scientific Computing (a CNAME to GitHub Pages needs a `CNAME` file here and
+   domain verification in the organisation; a server-side pull needs neither). Add the `CNAME` file only once
+   the DNS record exists: with it in place, `fsu-langcomp.github.io` redirects to the custom domain, so adding
+   it early takes the site offline.
+6. `robots.txt` and `sitemap.xml` are in place (19 December 2026); give the organisation a profile, since the
+   page links to it.
+7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
+   tjuzek.com; awaiting Tommie's confirmation.
+8. Cross-link from tjuzek.com (home, the PhD page, `llms.txt`) and from the department's page.
+9. When the podcast launches, add it under "Around the lab" (a comment marks the place).
+
+## Licence
+
+Proposed, as on tjuzek.com (see step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
+(`LICENSE-DATA`). The typefaces are not covered by either: they are under the SIL Open Font License, and their
+licence texts are in `assets/fonts/`.
+
+## AI assistance
+
+Claude (Anthropic), working in Claude Code, built this prototype from Tommie Juzek's notes and direction and
+drafted the wording from his published pages. Tommie decides what goes on the page.
+
+## Contact
+
+Thomas Stephan (Tommie) Juzek, Department of Scientific Computing, Florida State University.

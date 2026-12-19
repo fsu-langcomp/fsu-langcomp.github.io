@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://langcomp.sc.fsu.edu/sitemap.xml
