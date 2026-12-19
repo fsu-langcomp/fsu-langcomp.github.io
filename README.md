@@ -73,6 +73,19 @@ drifts one window width per cycle at its own pace, so the bundles slide past one
 in step with the gold). On a 1440 px window that is 16, 6 and 5 px a second. Under reduced motion all three
 stay still.
 
+## Scope
+
+A broad church (Tommie, 19 December 2026): the lab is a home for any student who wants to work on
+computational linguistics with Tommie, on the lab's directions or on a question of their own. The boundary is
+the one on his PhD page: language is the object of study. The current research still leads, so that reviewers,
+journalists, and search engines can tell what the lab is known for: About opens with it, and Research shows the
+two directions. The openness is said where students look: at the close of About, at the top of Study with us,
+in Contact, in the descriptions for search and sharing (meta, Open Graph, JSON-LD), and in the pointer to
+earlier work (experimental syntax, acceptability, and corpora) under Selected work. Say "with Tommie", never
+that the lab is the home of computational linguistics at FSU: Modern Languages and Linguistics runs the
+master's track. Work outside the two directions enters Research or People once it exists; a student's topic is
+named only with their agreement.
+
 ## Wording rules
 
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
