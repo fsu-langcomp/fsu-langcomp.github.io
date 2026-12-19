@@ -34,5 +34,7 @@
     drift.appendChild(svg);
     host.appendChild(drift);
   });
-  document.body.insertBefore(host, document.body.firstChild);
+  // Inside the masthead, so that the band sits behind the header only, not behind the menu.
+  var band = document.querySelector('.masthead') || document.body;
+  band.insertBefore(host, band.firstChild);
 })();

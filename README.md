@@ -46,6 +46,15 @@ Known cost: at full width a line of body text runs to about 165 characters; if t
 `.prose p` a `max-width` in `ch`. A multi-column version (label rail, split masthead, two or three columns) was
 tried the same day and dropped. Checked at 390, 700, 1024, 1280, 1536, and 1920 px.
 
+Changes of 19 December 2026 (Tommie's review of the preview): the menu is larger at every width (two rows on
+phones, one row from 560 px); the gold dash above the kicker is gone; the waves sit behind the masthead only,
+not behind the menu, and are a little stronger, with a soft paper-coloured halo keeping the kicker and the
+subtitle legible where lines cross them; the kicker reads Florida State University first (for visitors who do
+not know the department), a notch larger and in gold; the tagline became "Computational linguistics at Florida
+State University" and the "led by" byline was dropped, as Tommie now appears as PI under People; section
+headings are slightly larger; People is two groups of tiles, Members and "Former members, collaborators, and
+friends", and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
+
 ## Wording rules
 
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
