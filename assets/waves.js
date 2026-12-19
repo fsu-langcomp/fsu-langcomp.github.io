@@ -1,6 +1,7 @@
 /* The waves: three bundles of lines behind the masthead, as on the pages of the talk
    "What Is Left to Write?" (same construction, colours set in style.css for light mode).
-   Periodic over 1920 units, drawn twice as wide, drifted by a composited transform.
+   Periodic over 1920 units, drawn twice as wide, drifted by a composited transform; each bundle
+   drifts at its own pace (the classes in drift: are timed in style.css).
    Decorative only: aria-hidden, and still when the visitor prefers reduced motion. */
 (function () {
   var SVGNS = 'http://www.w3.org/2000/svg';
@@ -8,9 +9,9 @@
   host.className = 'waves';
   host.setAttribute('aria-hidden', 'true');
   var bundles = [
-    { cls: 'ba', cy: 650, amp: 185, k1: 1, k2: 3, b: 30, n: 16, dphi: 0.095, ph0: 0.4, drift: '', op0: 0.16, op1: 0.62 },
+    { cls: 'ba', cy: 650, amp: 185, k1: 1, k2: 3, b: 30, n: 16, dphi: 0.095, ph0: 0.4, drift: 'fast', op0: 0.16, op1: 0.62 },
     { cls: 'bb', cy: 420, amp: 225, k1: 1, k2: 2, b: 44, n: 14, dphi: 0.085, ph0: 2.2, drift: 'slow rev', op0: 0.14, op1: 0.5 },
-    { cls: 'bc', cy: 790, amp: 130, k1: 2, k2: 3, b: 22, n: 12, dphi: 0.12, ph0: 4.1, drift: 'slow', op0: 0.12, op1: 0.46 }
+    { cls: 'bc', cy: 790, amp: 130, k1: 2, k2: 3, b: 22, n: 12, dphi: 0.12, ph0: 4.1, drift: 'slower', op0: 0.12, op1: 0.46 }
   ];
   bundles.forEach(function (B) {
     var drift = document.createElement('div');

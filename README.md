@@ -67,6 +67,12 @@ row on phones and tablets, two on laptops and three on wide desktops. On phones 
 An entry without an image still works (the UW NLP people page, names only, is the reference for that). The
 three other entries show placeholder avatars for now (see step 10).
 
+The waves, later the same day (Tommie: the gold and the blue should move at different paces): each bundle
+drifts one window width per cycle at its own pace, so the bundles slide past one another. The gold takes 90 s
+(it was 180 s); the violet still takes 240 s, drifting the other way; the blue takes 300 s (it was 240 s, almost
+in step with the gold). On a 1440 px window that is 16, 6 and 5 px a second. Under reduced motion all three
+stay still.
+
 ## Wording rules
 
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
@@ -107,6 +113,11 @@ to an audience by name.
     were assigned without trying to match anyone (Alyssa 16, Bryce 7, Riley 11); Tommie may swap them by
     number. Before launch, every placeholder is replaced by a real photograph or removed, so that the name
     stands alone.
+11. Motion: the waves move on their own, for longer than five seconds, beside the content. WCAG 2.2.2
+    (Pause, Stop, Hide, level A) asks for a way to pause such motion, and is usually read as covering
+    decorative motion too. The page already stills the waves for visitors whose system asks for reduced
+    motion; whether that alone is enough is debated. The safe fix is a small pause button in the masthead.
+    Open: Tommie's decision (raised 19 December 2026).
 
 ## Licence
 
