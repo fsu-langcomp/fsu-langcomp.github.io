@@ -52,7 +52,7 @@ not behind the menu, and are a little stronger, with a soft paper-coloured halo 
 subtitle legible where lines cross them; the kicker reads Florida State University first (for visitors who do
 not know the department), a notch larger and in gold; the tagline became "Computational linguistics at Florida
 State University" and the "led by" byline was dropped, as Tommie now appears as PI under People; section
-headings are slightly larger; People is two groups of tiles, Members and "Former members, collaborators, and
+headings are larger (then larger again the same day: 1rem on phones, 1.1875rem from 900 px, in the darker grey); People is two groups of tiles, Members and "Former members, collaborators, and
 friends", and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
 
 ## Wording rules

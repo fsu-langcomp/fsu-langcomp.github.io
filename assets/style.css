@@ -146,10 +146,11 @@ h1 span { display: block; width: max-content; }
 
 /* ---------- sections ---------- */
 section.block { margin: 0 0 2.75rem; scroll-margin-top: 1.125rem; }
+/* Section headings: 1rem on phones, rising to 1.1875rem from 900px (on top of the growing root). */
 h2 {
-  font-family: var(--sans); font-size: 0.875rem; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3);
-  margin: 0 0 1rem; padding-top: 1.125rem; border-top: 1px solid var(--hair);
+  font-family: var(--sans); font-size: 1rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+  margin: 0 0 1.125rem; padding-top: 1.25rem; border-top: 1px solid var(--hair);
 }
 .prose p { color: var(--ink-2); text-wrap: pretty; }
 .prose p:last-child { margin-bottom: 0; }
@@ -214,6 +215,7 @@ footer p { margin: 0 0 0.625rem; }
 @media (min-width: 560px) {
   .topnav { font-size: 0.9375rem; column-gap: 1.5rem; }
   .masthead { padding: 3.75rem 0 4.25rem; }
+  h2 { font-size: 1.0625rem; }
   .sub { font-size: 1.5rem; }
   .two { grid-template-columns: 1fr 1fr; }
   .kicker span { display: inline; }
@@ -228,6 +230,7 @@ footer p { margin: 0 0 0.625rem; }
   .masthead { padding: 5rem 0 5.5rem; margin-bottom: 2rem; }
   .sub { font-size: 1.625rem; }
   .kicker { font-size: 0.9375rem; }
+  h2 { font-size: 1.1875rem; margin-bottom: 1.375rem; padding-top: 1.5rem; }
   .tiles { gap: 1rem; }
   .tile { padding: 1.125rem 1.25rem 1.1875rem; }
   .lead { font-size: 1.75rem; line-height: 1.3; }
