@@ -16,8 +16,11 @@ the links are a first draft for Tommie's review.
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
+| `assets/people/` | Photographs for the People tiles, one per person (`first-last.jpg`); not under the site's licences; kept out of git until final (step 10) |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
+| `robots.txt`, `sitemap.xml` | For search engines, pointing at `langcomp.sc.fsu.edu` |
 
 There is no build step. Edit the HTML and reload.
 
@@ -55,6 +58,12 @@ State University" and the "led by" byline was dropped, as Tommie now appears as 
 headings are larger (then larger again the same day: 1rem on phones, 1.1875rem from 900 px, in the darker grey); People is two groups of tiles, Members and "Former members, collaborators, and
 friends", and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
 
+Photographs, later the same day (Tommie: most lab sites show them, and everyone is keen): one per person, on
+the model of the PULSE Lab's team page (<https://pulse.sc.fsu.edu/team/>), a small photograph beside the name,
+with the role and the years on the tile's top line. Ours is a circle (as on tjuzek.com), 4.5rem, 5rem from
+900 px. A tile without a photograph shows the name alone. This replaces the earlier plan of no photographs at
+launch.
+
 ## Wording rules
 
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
@@ -82,12 +91,21 @@ to an audience by name.
    tjuzek.com; awaiting Tommie's confirmation.
 8. Cross-link from tjuzek.com (home, the PhD page, `llms.txt`) and from the department's page.
 9. When the podcast launches, add it under "Around the lab" (a comment marks the place).
+10. Photographs: one per person, each sent or approved by that person for this site. Crop square, at least
+    320 px (640 px is better), save as `assets/people/<first-last>.jpg`, and add it to the tile (the comment in
+    People says how). Better all at once than a mix of tiles with and without. Tommie's tile shows the
+    home-page portrait as a stand-in until he picks one; it is © McKenzie Harris, so the footer credit and the
+    JSON-LD `ImageObject` travel with it, and her permission should cover this site too. Until that is settled,
+    `assets/people/` is kept out of git through `.git/info/exclude`: remove that line when the photographs are
+    final, then commit them.
 
 ## Licence
 
 Proposed, as on tjuzek.com (see step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
 (`LICENSE-DATA`). The typefaces are not covered by either: they are under the SIL Open Font License, and their
-licence texts are in `assets/fonts/`.
+licence texts are in `assets/fonts/`. Nor are the photographs in `assets/people/`: they are shown with the
+permission of the people pictured, and their rights stay with them and with the photographers (the footer says
+so). Tommie's portrait is © McKenzie Harris, used with permission.
 
 ## AI assistance
 
