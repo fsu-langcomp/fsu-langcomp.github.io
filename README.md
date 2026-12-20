@@ -110,9 +110,9 @@ and every way in. It gives the PhD one line, without a date, with links to the d
 (<https://www.sc.fsu.edu/graduate/phd>, added at Tommie's request on 20 December 2026) and to the PhD page, which
 also holds the application links; so the September refresh of the PhD page is the only one needed, and Contact
 sends PhD enquiries to the PhD page. Facts that change live in one
-place; the rest agrees across the two sites (the programme's name; "language is the object of study"). Open (20
-December 2026): both sites say "PhD in Scientific Computing", but the department's page names the degree the
-"Ph.D. in Computational Science"; if Tommie agrees, change both together. If the
+place; the rest agrees across the two sites (the programme's name; "language is the object of study"). Settled
+20 December 2026 (Tommie): both sites name the degree as the department does, the PhD in Computational Science
+(they said "PhD in Scientific Computing", the department's name). If the
 site goes live before 15 January 2027, for instance at `fsu-langcomp.github.io`, the deadline may stand on the
 PhD line until then. The lab's structured data carries `"@id": "https://langcomp.sc.fsu.edu/#lab"` for
 tjuzek.com to point to; the cross-links are step 8 below.
