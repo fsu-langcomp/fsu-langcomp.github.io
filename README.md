@@ -77,14 +77,15 @@ stay still.
 
 A broad church (Tommie, 19 December 2026): the lab is a home for any student who wants to work on
 computational linguistics with Tommie, on the lab's directions or on a question of their own. The boundary is
-the one on his PhD page: language is the object of study. The current research still leads, so that reviewers,
-journalists, and search engines can tell what the lab is known for: About opens with it, and Research shows the
-two directions. The openness is said where students look: at the close of About, at the top of Study with us,
+the one on his PhD page: language is the object of study. About opens with the openness (Tommie, 20 December
+2026): the lab is a place at FSU for anyone interested in computational linguistics. The two directions follow
+at once as the current main ones, so that reviewers, journalists, and search engines still see straight away
+what the lab works on, and Research shows them in full. The openness is also said at the top of Study with us,
 in Contact, in the descriptions for search and sharing (meta, Open Graph, JSON-LD), and in the pointer to
-earlier work (experimental syntax, acceptability, and corpora) under Selected work. Say "with Tommie", never
-that the lab is the home of computational linguistics at FSU: Modern Languages and Linguistics runs the
-master's track. Work outside the two directions enters Research or People once it exists; a student's topic is
-named only with their agreement.
+earlier work (experimental syntax, acceptability, and corpora) under Selected work. Say "a place" or "with
+Tommie", never that the lab is the place or the home of computational linguistics at FSU: Modern Languages and
+Linguistics runs the master's track. Work outside the two directions enters Research or People once it exists;
+a student's topic is named only with their agreement.
 
 ## Relation to tjuzek.com
 
