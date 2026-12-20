@@ -201,8 +201,10 @@ so). Tommie's portrait is © McKenzie Harris, used with permission.
 
 ## AI assistance
 
-Claude (Anthropic), working in Claude Code, built this prototype from Tommie Juzek's notes and direction and
-drafted the wording from his published pages. Tommie decides what goes on the page.
+Claude (Anthropic), working in Claude Code, built this site under Tommie Juzek's direction. The text is either
+Tommie's own words, polished by Claude, or Claude's suggestions that he carefully weighed and accepted (the
+footer says so, in his terms of 20 December 2026). The first drafts were Claude's, from his published pages.
+Nothing goes live that Tommie has not reviewed, so that the footer stays true.
 
 ## Contact
 
