@@ -124,9 +124,8 @@ to an audience by name.
 
 1. Tommie reviews the wording, above all the tagline, the About paragraphs and the two research directions.
 2. Everything tagged `pending` in `index.html` is settled. People: settled on 19 December 2026; keep each person
-   under the heading they agreed to (Tommie's planning notes hold the details). Still open: whether the
-   FLAIRS-38 paper is listed (it is not on tjuzek.com, and its one-line description here is taken from the title
-   alone).
+   under the heading they agreed to (Tommie's planning notes hold the details). The FLAIRS-38 paper
+   is listed (Tommie, 20 December 2026); its one-line description was checked against the arXiv abstract.
 3. Remove the `.proto` note and the `.pending` tags; change `robots` to `index, follow`.
 4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
    hostname.
