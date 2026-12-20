@@ -11,7 +11,7 @@ the links are a first draft for Tommie's review.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: one page with the sections About, Research (the papers grouped under the two focuses), People, Study with us, Around the lab, Contact |
+| `index.html` | The whole site: one page with the sections About, Research (the papers grouped under the two focuses), People, Around the lab, Study with us, Contact |
 | `assets/style.css` | The style: Newsreader and Inter, hairlines, one gold accent, light mode only |
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
@@ -81,9 +81,10 @@ At Tommie's request the same day, the notes that closed the two focuses (the ope
 causality) moved to About, made more general; AI Word Explorer was dropped as out of date; and the pointer to
 Tommie's research page and Google Scholar was left out for now, since in a lab it set him above the others. The two focuses sit
 side by side from 900 px, their headings sharing a row so that the two lists start level, and one after the
-other below that. People follows Research, just above Study with
-us, so the papers follow the directions they back and the members sit above the routes into the lab. Checked
-at 390, 900, and 1440 px.
+other below that. People follows Research, so the papers follow the directions they back. Checked at 390,
+900, and 1440 px. Later the same day, at Tommie's suggestion, Around the lab moved up to follow People, so
+that Study with us leads straight into Contact and the page ends on how to join and how to write (checked at
+390 and 1440 px).
 
 ## Scope
 
