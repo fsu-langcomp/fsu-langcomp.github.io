@@ -106,9 +106,13 @@ Agreed 19 December 2026 (Tommie): the PhD page, <https://tjuzek.com/phd/>, stays
 fact about doing a PhD with Tommie: whether there is an opening, the funding deadline, fit, funding,
 eligibility, and how to write. An applicant applies to the programme and finds an advisor, so the page speaks in
 his voice, and it moves with him, which this hostname would not. This site shows the group a student would join
-and every way in. It gives the PhD one line and a link, without a date, so that the September refresh of the
-PhD page is the only one needed, and Contact sends PhD enquiries to the PhD page. Facts that change live in one
-place; the rest agrees across the two sites (the programme's name; "language is the object of study"). If the
+and every way in. It gives the PhD one line, without a date, with links to the department's page for the degree
+(<https://www.sc.fsu.edu/graduate/phd>, added at Tommie's request on 20 December 2026) and to the PhD page, which
+also holds the application links; so the September refresh of the PhD page is the only one needed, and Contact
+sends PhD enquiries to the PhD page. Facts that change live in one
+place; the rest agrees across the two sites (the programme's name; "language is the object of study"). Open (20
+December 2026): both sites say "PhD in Scientific Computing", but the department's page names the degree the
+"Ph.D. in Computational Science"; if Tommie agrees, change both together. If the
 site goes live before 15 January 2027, for instance at `fsu-langcomp.github.io`, the deadline may stand on the
 PhD line until then. The lab's structured data carries `"@id": "https://langcomp.sc.fsu.edu/#lab"` for
 tjuzek.com to point to; the cross-links are step 8 below.
