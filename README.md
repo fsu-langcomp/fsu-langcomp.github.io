@@ -75,9 +75,13 @@ stay still.
 
 Changes of 20 December 2026 (Tommie's content pass): About is in Tommie's own words (see Scope). The research
 cards and Selected work are now one Research section, because the cards repeated About and the paper lines.
-Each focus has a small label in Tommie's words from About ("Model mechanisms", "The ‘what’ and its impact"),
-its title, its papers, and one closing line (the open question; the caution on causality). The two focuses sit
-side by side from 900 px and one after the other below that. People follows Research, just above Study with
+Each focus has one heading that joins Tommie's words from About to its title ("Model mechanisms: Where model
+language behaviour comes from"; "The ‘what’ and its impact: AI-associated language change"), then its papers.
+At Tommie's request the same day, the notes that closed the two focuses (the open question; the caution on
+causality) moved to About, made more general; AI Word Explorer was dropped as out of date; and the pointer to
+Tommie's research page and Google Scholar was left out for now, since in a lab it set him above the others. The two focuses sit
+side by side from 900 px, their headings sharing a row so that the two lists start level, and one after the
+other below that. People follows Research, just above Study with
 us, so the papers follow the directions they back and the members sit above the routes into the lab. Checked
 at 390, 900, and 1440 px.
 
@@ -85,13 +89,13 @@ at 390, 900, and 1440 px.
 
 A broad church (Tommie, 19 December 2026): the lab is a home for any student who wants to work on
 computational linguistics with Tommie, on the lab's directions or on a question of their own. The boundary is
-the one on his PhD page: language is the object of study. About is in Tommie's own words (20 December 2026),
-with only language errors fixed, so keep it close to them. It opens with the openness: the lab is a place at FSU
+the one on his PhD page: language is the object of study. The first two paragraphs of About are in Tommie's own words (20
+December 2026), with only language errors fixed, so keep them close to his words; the third holds the notes on
+causality and on open questions, moved there from Research at his request. It opens with the openness: the lab is a place at FSU
 for anyone interested in computational linguistics, and the approaches are computational in a broad sense. The
 two current focuses follow at once, so that reviewers, journalists, and search engines still see straight away
 what the lab works on, and Research lists the work under each. The openness is also said at the top of Study with us,
-in Contact, in the descriptions for search and sharing (meta, Open Graph, JSON-LD), and in the pointer to
-earlier work (experimental syntax, acceptability, and corpora) at the end of Research. Say "a place" or "with
+in Contact, and in the descriptions for search and sharing (meta, Open Graph, JSON-LD). Say "a place" or "with
 Tommie", never that the lab is the place or the home of computational linguistics at FSU: Modern Languages and
 Linguistics runs the master's track. Work outside the two directions enters Research or People once it exists;
 a student's topic is named only with their agreement.
