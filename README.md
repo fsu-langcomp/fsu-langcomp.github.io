@@ -84,7 +84,9 @@ side by side from 900 px, their headings sharing a row so that the two lists sta
 other below that. People follows Research, so the papers follow the directions they back. Checked at 390,
 900, and 1440 px. Later the same day, at Tommie's suggestion, Around the lab moved up to follow People, so
 that Study with us leads straight into Contact and the page ends on how to join and how to write (checked at
-390 and 1440 px).
+390 and 1440 px). Contact now gives only the address ("Write to Tommie at tjuzek@fsu.edu"), at his request:
+the PhD route is the line just above it, and after a jump to Contact from the menu that line stays in view on
+laptops and most phones (measured; on the smallest phones it sits just above the screen).
 
 ## Scope
 
@@ -95,8 +97,8 @@ December 2026), with only language errors fixed, so keep them close to his words
 causality and on open questions, moved there from Research at his request. It opens with the openness: the lab is a place at FSU
 for anyone interested in computational linguistics, and the approaches are computational in a broad sense. The
 two current focuses follow at once, so that reviewers, journalists, and search engines still see straight away
-what the lab works on, and Research lists the work under each. The openness is also said at the top of Study with us,
-in Contact, and in the descriptions for search and sharing (meta, Open Graph, JSON-LD). Say "a place" or "with
+what the lab works on, and Research lists the work under each. The openness is also said at the top of Study with us
+and in the descriptions for search and sharing (meta, Open Graph, JSON-LD). Say "a place" or "with
 Tommie", never that the lab is the place or the home of computational linguistics at FSU: Modern Languages and
 Linguistics runs the master's track. Work outside the two directions enters Research or People once it exists;
 a student's topic is named only with their agreement.
@@ -109,8 +111,8 @@ eligibility, and how to write. An applicant applies to the programme and finds a
 his voice, and it moves with him, which this hostname would not. This site shows the group a student would join
 and every way in. It gives the PhD one line, without a date, with links to the department's page for the degree
 (<https://www.sc.fsu.edu/graduate/phd>, added at Tommie's request on 20 December 2026) and to the PhD page, which
-also holds the application links; so the September refresh of the PhD page is the only one needed, and Contact
-sends PhD enquiries to the PhD page. Facts that change live in one
+also holds the application links; so the September refresh of the PhD page is the only one needed. Contact, which
+follows that line, gives only the address (Tommie, 20 December 2026). Facts that change live in one
 place; the rest agrees across the two sites (the programme's name; "language is the object of study"). Settled
 20 December 2026 (Tommie): both sites name the degree as the department does, the PhD in Computational Science
 (they said "PhD in Scientific Computing", the department's name). If the
