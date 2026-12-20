@@ -86,7 +86,10 @@ other below that. People follows Research, so the papers follow the directions t
 that Study with us leads straight into Contact and the page ends on how to join and how to write (checked at
 390 and 1440 px). Contact now gives only the address ("Write to Tommie at tjuzek@fsu.edu"), at his request:
 the PhD route is the line just above it, and after a jump to Contact from the menu that line stays in view on
-laptops and most phones (measured; on the smallest phones it sits just above the screen).
+laptops and most phones (measured; on the smallest phones it sits just above the screen). The footer is now
+two lines, its items separated by middle dots (his request, the same day): the lab, the department, the
+university, and the date, then the credits. A no-break space before each dot keeps a wrapped line from starting
+with one; at 1440 px the footer is three lines instead of four paragraphs.
 
 ## Scope
 
