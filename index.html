@@ -41,6 +41,13 @@
     "@type": "Person",
     "@id": "https://tjuzek.com/#person",
     "name": "Thomas Stephan Juzek",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://langcomp.sc.fsu.edu/assets/people/thomas-stephan-juzek.jpg",
+      "creator": { "@type": "Person", "name": "McKenzie Harris" },
+      "creditText": "McKenzie Harris",
+      "copyrightNotice": "© McKenzie Harris"
+    },
     "alternateName": "Tommie Juzek",
     "jobTitle": "Assistant Professor of Computational Linguistics",
     "url": "https://tjuzek.com/"
@@ -172,9 +179,9 @@
     <!-- On the model of the GUCL people page (gucl.georgetown.edu): a round photograph beside the name, the role,
          and a line on the work. Every entry names the person's role; in the second group it says which of the
          three the person is: never call a collaborator or friend a member or former member.
-         Until the photographs come, all at once, every entry shows the person's initials in a single-colour
-         circle (Tommie, 20 December 2026), his own included, so that no entry stands apart and the page can go
-         live without photographs. The initials carry aria-hidden, since the name follows at once.
+         Until their photographs come, the other entries show the person's initials in a single-colour circle
+         (Tommie, 20 December 2026), so that the page can go live without them; Tommie's tile keeps his portrait
+         (his decision, the same day). The initials carry aria-hidden, since the name follows at once.
          Photographs, later: assets/people/<first-last>.jpg, square, at least 320 px, each with the person's OK;
          replace the span with <img class="portrait" src="..." alt="(the name)" width="320" height="320"
          loading="lazy" decoding="async"> (README, step 10). The Mii-style placeholders of the preview never go
@@ -183,7 +190,7 @@
     <p class="group">Members</p>
     <ul class="people">
       <li class="person">
-        <span class="portrait initials" aria-hidden="true">TJ</span>
+        <img class="portrait" src="assets/people/thomas-stephan-juzek.jpg" alt="Tommie Juzek" width="320" height="320" loading="lazy" decoding="async">
         <span class="who">
           <span class="name"><a href="https://tjuzek.com/">Tommie Juzek</a></span>
           <span class="tag">Principal investigator<span class="years">since 2026</span></span>
@@ -299,16 +306,15 @@
   </section>
 
   <!-- Two lines, items separated by middle dots (Tommie, 20 December 2026): who and when, then the credits. A
-       no-break space before each dot keeps a wrapped line from starting with one. When the photographs come,
-       add to the credits: "Photographs are shown with the permission of the people pictured and are not covered
-       by the site's licences", and for Tommie's portrait "photo of Tommie Juzek © McKenzie Harris, used with
-       permission" (README, step 10). -->
+       no-break space before each dot keeps a wrapped line from starting with one. -->
   <footer>
     <p>Language and Computation Lab&nbsp;&middot; <a href="https://www.sc.fsu.edu/">Department of Scientific
       Computing</a>&nbsp;&middot; Florida State University&nbsp;&middot; <span class="nowrap">Last updated
       20 December 2026</span></p>
     <p>Built with Claude Code from Tommie Juzek&rsquo;s notes and direction&nbsp;&middot; Type: Newsreader and Inter
-      (SIL Open Font License)</p>
+      (SIL Open Font License)&nbsp;&middot; Photographs are shown with the permission of the people pictured and are
+      not covered by the site&rsquo;s licences; photo of Tommie Juzek &copy;&nbsp;McKenzie Harris, used with
+      permission</p>
   </footer>
 
 </main>

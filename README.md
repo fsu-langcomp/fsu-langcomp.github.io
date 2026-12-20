@@ -16,7 +16,7 @@ the links are a first draft for Tommie's review.
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
-| `assets/people/` | Photographs for People, one per person (`first-last.jpg`), for when they come; until then the tiles show initials (step 10). Not under the site's licences; kept out of git until final |
+| `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's portrait now, the others when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
@@ -65,10 +65,9 @@ replaces the earlier plan of no photographs at launch. The model is the GUCL peo
 years, and a line on the work, with no boxes. The circle is 5.5rem, 6.5rem from 900 px. There is one person per
 row on phones and tablets, two on laptops and three on wide desktops. On phones the years go on their own line.
 An entry without an image still works (the UW NLP people page, names only, is the reference for that). Until
-the photographs come, every entry shows the person's initials in a single-colour circle: Tommie asked for them in
-place of the placeholder avatars (20 December 2026), so that the page can go live before the photographs, and his
-own tile has them too (Claude's call the same day, so that no entry stands apart; his portrait comes back with
-the others' photographs). See step 10.
+their photographs come, the other entries show the person's initials in a single-colour circle: Tommie asked for
+them in place of the placeholder avatars (20 December 2026), so that the page can go live before the
+photographs. His own tile keeps his portrait (his decision, the same day). See step 10.
 
 The waves, later the same day (Tommie: the gold and the blue should move at different paces): each bundle
 drifts one window width per cycle at its own pace, so the bundles slide past one another. The gold takes 90 s
@@ -172,16 +171,17 @@ to an audience by name.
      line ("If you want to find out where model language behaviour comes from"); half a sentence could carry
      the broad church, which its "In short" box and its section on fit already state.
 9. When the podcast launches, add it under "Around the lab" (a comment marks the place).
-10. Photographs: not needed for launch. Until they come, every tile shows the person's initials in a
-    single-colour circle, a light tint of the gold (`.initials`; Tommie, 20 December 2026). When they come, one
+10. Photographs: not needed for launch. Until they come, the other tiles show the person's initials in a
+    single-colour circle, a light tint of the gold (`.initials`; Tommie, 20 December 2026); Tommie's tile keeps
+    his portrait (his decision, the same day). When they come, one
     per person, each sent or approved by that person for this site: crop square, at least 320 px (640 px is
     better), save as `assets/people/<first-last>.jpg`, and swap the initials for the image (the comment in
-    People says how). Better all at once than a mix of tiles with and without. For Tommie's tile, the
-    home-page portrait is the stand-in until he picks one; it is © McKenzie Harris, so it brings back the
-    footer credit (the comment above the footer has the wording) and the JSON-LD `ImageObject` on the founder
-    (`url`, `creator`, `creditText`, `copyrightNotice`), and her permission should cover this site too.
-    `assets/people/` is kept out of git through `.git/info/exclude`: remove that line when the photographs are
-    final, then commit them.
+    People says how). Better all at once than a mix of tiles with and without. Tommie's tile shows the
+    home-page portrait, as a stand-in until he picks one; it is © McKenzie Harris, so the footer credit and the
+    JSON-LD `ImageObject` on the founder travel with it. Her permission covers this site too (Tommie, 20
+    December 2026), so the portrait is committed: it is tjuzek.com's 320 px `thomas-juzek-avatar.jpg`, with no
+    metadata. `assets/people/` is no longer kept out of git; commit each new photograph only once its person has
+    approved it. Tommie will use the site to ask the others for their photographs.
     **The Mii-style placeholders never go live.** The preview showed avatars cropped from a sheet Tommie
     supplied (19 December 2026), which imitate Nintendo's Mii characters. They left the page on 20 December
     2026, and their crops left `assets/people/`, so they cannot be committed with the photographs.
@@ -195,9 +195,9 @@ to an audience by name.
 
 Proposed, as on tjuzek.com (see step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
 (`LICENSE-DATA`). The typefaces are not covered by either: they are under the SIL Open Font License, and their
-licence texts are in `assets/fonts/`. Nor will the photographs be, once they are shown (step 10): they are shown with the
-permission of the people pictured, and their rights stay with them and with the photographers (the footer will
-then say so). Tommie's portrait is © McKenzie Harris, used with permission.
+licence texts are in `assets/fonts/`. Nor are the photographs in `assets/people/`: they are shown with the
+permission of the people pictured, and their rights stay with them and with the photographers (the footer says
+so). Tommie's portrait is © McKenzie Harris, used with permission.
 
 ## AI assistance
 
