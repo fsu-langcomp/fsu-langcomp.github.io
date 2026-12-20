@@ -77,9 +77,10 @@ stay still.
 
 A broad church (Tommie, 19 December 2026): the lab is a home for any student who wants to work on
 computational linguistics with Tommie, on the lab's directions or on a question of their own. The boundary is
-the one on his PhD page: language is the object of study. About opens with the openness (Tommie, 20 December
-2026): the lab is a place at FSU for anyone interested in computational linguistics. The two directions follow
-at once as the current main ones, so that reviewers, journalists, and search engines still see straight away
+the one on his PhD page: language is the object of study. About is in Tommie's own words (20 December 2026),
+with only language errors fixed, so keep it close to them. It opens with the openness: the lab is a place at FSU
+for anyone interested in computational linguistics, and the approaches are computational in a broad sense. The
+two current focuses follow at once, so that reviewers, journalists, and search engines still see straight away
 what the lab works on, and Research shows them in full. The openness is also said at the top of Study with us,
 in Contact, in the descriptions for search and sharing (meta, Open Graph, JSON-LD), and in the pointer to
 earlier work (experimental syntax, acceptability, and corpora) under Selected work. Say "a place" or "with
