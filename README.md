@@ -4,8 +4,9 @@ Source of the lab website, to be served at <https://langcomp.sc.fsu.edu/> from t
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: private prototype, 24 November 2026.** Not pushed, not live, not indexed. The wording, the names and
-the links are a first draft for Tommie's review.
+**Status: prototype, updated 20 December 2026.** Not pushed, not live, not indexed. The page's note now says only
+"Prototype, updated 20 December 2026" (Tommie, the same day); the rule it used to state still holds: the
+wording, the names, and the links go live only after Tommie's review.
 
 ## What is here
 
