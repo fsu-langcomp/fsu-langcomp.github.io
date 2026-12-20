@@ -115,6 +115,10 @@ tjuzek.com to point to; the cross-links are step 8 below.
 
 ## Wording rules
 
+Tommie's tile under People reads "Tommie Juzek" (his choice, 20 December 2026), without the courtesy
+appointment in Modern Languages and Linguistics; the structured data keeps "Thomas Stephan Juzek", with "Tommie
+Juzek" as the alternate name, so the tile still connects to his record on tjuzek.com.
+
 The rules of tjuzek.com apply: British English, no em dashes, the Oxford comma. On AI and human language the
 register is hedged: an association has been measured, causality has not been established. For model behaviour,
 use "model language behaviour" and "misalignment"; preference training "tilts". Do not add sections addressed
