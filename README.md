@@ -11,7 +11,7 @@ the links are a first draft for Tommie's review.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: one page with the sections About, Research, People, Selected work, Study with us, Around the lab, Contact |
+| `index.html` | The whole site: one page with the sections About, Research, Selected work, People, Study with us, Around the lab, Contact |
 | `assets/style.css` | The style: Newsreader and Inter, hairlines, one gold accent, light mode only |
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
