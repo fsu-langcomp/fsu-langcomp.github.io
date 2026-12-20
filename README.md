@@ -16,7 +16,7 @@ the links are a first draft for Tommie's review.
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
-| `assets/people/` | Photographs for People, one per person (`first-last.jpg`), and the preview's placeholder avatars (`placeholder-NN.jpg`, never to go live); not under the site's licences; kept out of git until final (step 10) |
+| `assets/people/` | Photographs for People, one per person (`first-last.jpg`), for when they come; until then the tiles show initials (step 10). Not under the site's licences; kept out of git until final |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
@@ -64,8 +64,11 @@ replaces the earlier plan of no photographs at launch. The model is the GUCL peo
 (<https://pulse.sc.fsu.edu/team/>): a round photograph beside the text, then the name, the role with the
 years, and a line on the work, with no boxes. The circle is 5.5rem, 6.5rem from 900 px. There is one person per
 row on phones and tablets, two on laptops and three on wide desktops. On phones the years go on their own line.
-An entry without an image still works (the UW NLP people page, names only, is the reference for that). The
-three other entries show placeholder avatars for now (see step 10).
+An entry without an image still works (the UW NLP people page, names only, is the reference for that). Until
+the photographs come, every entry shows the person's initials in a single-colour circle: Tommie asked for them in
+place of the placeholder avatars (20 December 2026), so that the page can go live before the photographs, and his
+own tile has them too (Claude's call the same day, so that no entry stands apart; his portrait comes back with
+the others' photographs). See step 10.
 
 The waves, later the same day (Tommie: the gold and the blue should move at different paces): each bundle
 drifts one window width per cycle at its own pace, so the bundles slide past one another. The gold takes 90 s
@@ -86,7 +89,8 @@ other below that. People follows Research, so the papers follow the directions t
 that Study with us leads straight into Contact and the page ends on how to join and how to write (checked at
 390 and 1440 px). Contact now gives only the address ("Write to Tommie at tjuzek@fsu.edu"), at his request:
 the PhD route is the line just above it, and after a jump to Contact from the menu that line stays in view on
-laptops and most phones (measured; on the smallest phones it sits just above the screen). The footer is now
+laptops and most phones (measured; on the smallest phones it sits just above the screen). On People, initials
+in a single-colour circle replace the placeholder avatars (step 10). The footer is now
 two lines, its items separated by middle dots (his request, the same day): the lab, the department, the
 university, and the date, then the credits. A no-break space before each dot keeps a wrapped line from starting
 with one; at 1440 px the footer is three lines instead of four paragraphs.
@@ -168,19 +172,19 @@ to an audience by name.
      line ("If you want to find out where model language behaviour comes from"); half a sentence could carry
      the broad church, which its "In short" box and its section on fit already state.
 9. When the podcast launches, add it under "Around the lab" (a comment marks the place).
-10. Photographs: one per person, each sent or approved by that person for this site. Crop square, at least
-    320 px (640 px is better), save as `assets/people/<first-last>.jpg`, and add it to the tile (the comment in
-    People says how). Better all at once than a mix of tiles with and without. Tommie's tile shows the
-    home-page portrait as a stand-in until he picks one; it is © McKenzie Harris, so the footer credit and the
-    JSON-LD `ImageObject` travel with it, and her permission should cover this site too. Until that is settled,
+10. Photographs: not needed for launch. Until they come, every tile shows the person's initials in a
+    single-colour circle, a light tint of the gold (`.initials`; Tommie, 20 December 2026). When they come, one
+    per person, each sent or approved by that person for this site: crop square, at least 320 px (640 px is
+    better), save as `assets/people/<first-last>.jpg`, and swap the initials for the image (the comment in
+    People says how). Better all at once than a mix of tiles with and without. For Tommie's tile, the
+    home-page portrait is the stand-in until he picks one; it is © McKenzie Harris, so it brings back the
+    footer credit (the comment above the footer has the wording) and the JSON-LD `ImageObject` on the founder
+    (`url`, `creator`, `creditText`, `copyrightNotice`), and her permission should cover this site too.
     `assets/people/` is kept out of git through `.git/info/exclude`: remove that line when the photographs are
     final, then commit them.
-    **Placeholders never go live.** `placeholder-01.jpg` to `placeholder-16.jpg` are cropped from an avatar
-    sheet Tommie supplied (19 December 2026, numbered in reading order, row by row). They imitate Nintendo's Mii
-    characters, and on a live page they would read as pictures of the people named. They carry `alt=""`. They
-    were assigned without trying to match anyone (Alyssa 16, Bryce 7, Riley 11); Tommie may swap them by
-    number. Before launch, every placeholder is replaced by a real photograph or removed, so that the name
-    stands alone.
+    **The Mii-style placeholders never go live.** The preview showed avatars cropped from a sheet Tommie
+    supplied (19 December 2026), which imitate Nintendo's Mii characters. They left the page on 20 December
+    2026, and their crops left `assets/people/`, so they cannot be committed with the photographs.
 11. Motion: the waves move on their own, for longer than five seconds, beside the content. WCAG 2.2.2
     (Pause, Stop, Hide, level A) asks for a way to pause such motion, and is usually read as covering
     decorative motion too. The page already stills the waves for visitors whose system asks for reduced
@@ -191,9 +195,9 @@ to an audience by name.
 
 Proposed, as on tjuzek.com (see step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
 (`LICENSE-DATA`). The typefaces are not covered by either: they are under the SIL Open Font License, and their
-licence texts are in `assets/fonts/`. Nor are the photographs in `assets/people/`: they are shown with the
-permission of the people pictured, and their rights stay with them and with the photographers (the footer says
-so). Tommie's portrait is © McKenzie Harris, used with permission.
+licence texts are in `assets/fonts/`. Nor will the photographs be, once they are shown (step 10): they are shown with the
+permission of the people pictured, and their rights stay with them and with the photographers (the footer will
+then say so). Tommie's portrait is © McKenzie Harris, used with permission.
 
 ## AI assistance
 
