@@ -11,7 +11,7 @@ the links are a first draft for Tommie's review.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: one page with the sections About, Research, Selected work, People, Study with us, Around the lab, Contact |
+| `index.html` | The whole site: one page with the sections About, Research (the papers grouped under the two focuses), People, Study with us, Around the lab, Contact |
 | `assets/style.css` | The style: Newsreader and Inter, hairlines, one gold accent, light mode only |
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
@@ -73,6 +73,14 @@ drifts one window width per cycle at its own pace, so the bundles slide past one
 in step with the gold). On a 1440 px window that is 16, 6 and 5 px a second. Under reduced motion all three
 stay still.
 
+Changes of 20 December 2026 (Tommie's content pass): About is in Tommie's own words (see Scope). The research
+cards and Selected work are now one Research section, because the cards repeated About and the paper lines.
+Each focus has a small label in Tommie's words from About ("Model mechanisms", "The ‘what’ and its impact"),
+its title, its papers, and one closing line (the open question; the caution on causality). The two focuses sit
+side by side from 900 px and one after the other below that. People follows Research, just above Study with
+us, so the papers follow the directions they back and the members sit above the routes into the lab. Checked
+at 390, 900, and 1440 px.
+
 ## Scope
 
 A broad church (Tommie, 19 December 2026): the lab is a home for any student who wants to work on
@@ -81,9 +89,9 @@ the one on his PhD page: language is the object of study. About is in Tommie's o
 with only language errors fixed, so keep it close to them. It opens with the openness: the lab is a place at FSU
 for anyone interested in computational linguistics, and the approaches are computational in a broad sense. The
 two current focuses follow at once, so that reviewers, journalists, and search engines still see straight away
-what the lab works on, and Research shows them in full. The openness is also said at the top of Study with us,
+what the lab works on, and Research lists the work under each. The openness is also said at the top of Study with us,
 in Contact, in the descriptions for search and sharing (meta, Open Graph, JSON-LD), and in the pointer to
-earlier work (experimental syntax, acceptability, and corpora) under Selected work. Say "a place" or "with
+earlier work (experimental syntax, acceptability, and corpora) at the end of Research. Say "a place" or "with
 Tommie", never that the lab is the place or the home of computational linguistics at FSU: Modern Languages and
 Linguistics runs the master's track. Work outside the two directions enters Research or People once it exists;
 a student's topic is named only with their agreement.

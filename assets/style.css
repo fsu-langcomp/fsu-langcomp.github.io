@@ -160,17 +160,12 @@ h2 {
 .prose p:last-child { margin-bottom: 0; }
 .lead { font-size: 1.375rem; line-height: 1.38; font-weight: 400; color: var(--ink) !important; }
 
-/* the two research directions */
-.two { display: grid; grid-template-columns: 1fr; gap: 0.75rem; margin: 0; }
-.card {
-  display: block; color: var(--ink);
-  border: 1px solid var(--axis); border-radius: 10px;
-  padding: 1rem 1.125rem 0.9375rem;
-  background: rgba(251, 249, 244, 0.86);
-}
-.card .label { display: block; font-family: var(--sans); font-size: 0.71875rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 0.25rem; }
-.card .title { display: block; font-size: 1.4375rem; line-height: 1.2; font-weight: 450; }
-.card p { font-size: 1.0625rem; line-height: 1.5; color: var(--ink-2); margin: 0.5rem 0 0; text-wrap: pretty; }
+/* Research: the two focuses, each with its work; one after the other, side by side from 900px */
+.strands { display: grid; grid-template-columns: 1fr; gap: 2.25rem; }
+.strand hgroup { margin: 0 0 1.125rem; }
+.strand .label { font-family: var(--sans); font-size: 0.71875rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 0.25rem; }
+.strand h3 { font-size: 1.4375rem; line-height: 1.2; font-weight: 450; margin: 0; text-wrap: balance; }
+.strand .coda { font-size: 1.03125rem; line-height: 1.45; color: var(--ink-2); margin: 1.125rem 0 0; text-wrap: pretty; }
 
 /* lists of work */
 .reading { list-style: none; margin: 0; padding: 0; }
@@ -228,7 +223,6 @@ footer p { margin: 0 0 0.625rem; }
   .person .years { display: inline; }
   .person .years::before { content: " \00B7  "; }
   .sub { font-size: 1.5rem; }
-  .two { grid-template-columns: 1fr 1fr; }
   .kicker span { display: inline; }
   .kicker .sep { display: inline; }
   .route li { grid-template-columns: 9.5rem 1fr; column-gap: 1.25rem; row-gap: 2px; }
@@ -247,8 +241,7 @@ footer p { margin: 0 0 0.625rem; }
   .person .portrait { width: 6.5rem; height: 6.5rem; }
   .lead { font-size: 1.75rem; line-height: 1.3; }
   section.block { margin-bottom: 3.5rem; }
-  .two { gap: 1.25rem; }
-  .card { padding: 1.25rem 1.375rem 1.1875rem; }
+  .strands { grid-template-columns: 1fr 1fr; column-gap: 2.75rem; }
   .route li { grid-template-columns: 15rem 1fr; padding: 1.0625rem 0; }
 }
 
@@ -256,6 +249,5 @@ footer p { margin: 0 0 0.625rem; }
   .waves, .topnav, .skip, .proto { display: none; }
   html { font-size: 100%; }
   body { background: #fff; font-size: 11pt; }
-  .card { background: #fff; }
   h1 { font-size: 30pt !important; white-space: normal; }
 }
