@@ -4,10 +4,10 @@ Source of the lab website, to be served at <https://langcomp.sc.fsu.edu/> from t
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: prototype, updated 20 December 2026.** Online at <https://fsu-langcomp.github.io/> since 20 December
+**Status: prototype, updated 21 December 2026.** Online at <https://fsu-langcomp.github.io/> since 20 December
 2026 (Tommie's go-ahead, to share with students), from the public repository
 `fsu-langcomp/fsu-langcomp.github.io`; not indexed (`noindex`). The department's address, `langcomp.sc.fsu.edu`,
-waits for Scientific Computing (step 5). The page's note says only "Prototype, updated 20 December 2026".
+waits for Scientific Computing (step 5). The page's note says only "Prototype, updated" and the date.
 **Each push publishes**, so push only on Tommie's go-ahead, and only text he has reviewed: the footer's AI
 statement depends on it.
 
@@ -20,7 +20,7 @@ statement depends on it.
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
-| `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's portrait now, the others when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
+| `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's and Alyssa's now (Alyssa's since 21 December 2026), Bryce's and Riley's when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
@@ -71,7 +71,11 @@ row on phones and tablets, two on laptops and three on wide desktops. On phones 
 An entry without an image still works (the UW NLP people page, names only, is the reference for that). Until
 their photographs come, the other entries show the person's initials in a single-colour circle: Tommie asked for
 them in place of the placeholder avatars (20 December 2026), so that the page can go live before the
-photographs. His own tile keeps his portrait (his decision, the same day). See step 10.
+photographs. His own tile keeps his portrait (his decision, the same day), and Alyssa's tile has had a photograph
+since 21 December 2026. See step 10. The links under a name go to the person's own public pages, as Tommie passed
+them on (21 December 2026): Alyssa's LinkedIn and GitHub, Bryce's profile on FSU's AI site
+(<https://ai.fsu.edu/research/bryce-anderson>), and Riley's Google Scholar profile. In anything written about the
+people on People, use names, not pronouns; where a pronoun cannot be avoided, "they" (Tommie, 21 December 2026).
 
 The waves, later the same day (Tommie: the gold and the blue should move at different paces): each bundle
 drifts one window width per cycle at its own pace, so the bundles slide past one another. The gold takes 90 s
@@ -180,12 +184,17 @@ to an audience by name.
     his portrait (his decision, the same day). When they come, one
     per person, each sent or approved by that person for this site: crop square, at least 320 px (640 px is
     better), save as `assets/people/<first-last>.jpg`, and swap the initials for the image (the comment in
-    People says how). Better all at once than a mix of tiles with and without. Tommie's tile shows the
+    People says how). Tommie adds each photograph as it comes, so photographs and initials stand side by side
+    in the meantime. Tommie's tile shows the
     home-page portrait, as a stand-in until he picks one; it is © McKenzie Harris, so the footer credit and the
     JSON-LD `ImageObject` on the founder travel with it. Her permission covers this site too (Tommie, 20
     December 2026), so the portrait is committed: it is tjuzek.com's 320 px `thomas-juzek-avatar.jpg`, with no
     metadata. `assets/people/` is no longer kept out of git; commit each new photograph only once its person has
-    approved it. Tommie will use the site to ask the others for their photographs.
+    approved it. Tommie will use the site to ask the others for their photographs. Alyssa's came first
+    (21 December 2026, through Tommie, with the LinkedIn and GitHub links for the tile): cropped square from the
+    1365 × 2048 original to match the framing of Tommie's (the head near the top, the eyes about a third of the way
+    down), scaled to 320 px, and saved from its pixels alone. Do the same with each photograph, so that no
+    metadata goes live: this original carried the camera's serial number and the time of the shoot.
     **The Mii-style placeholders never go live.** The preview showed avatars cropped from a sheet Tommie
     supplied (19 December 2026), which imitate Nintendo's Mii characters. They left the page on 20 December
     2026, and their crops left `assets/people/`, so they cannot be committed with the photographs.
