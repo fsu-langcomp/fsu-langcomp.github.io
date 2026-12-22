@@ -4,7 +4,7 @@ Source of the lab website, to be served at <https://langcomp.sc.fsu.edu/> from t
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: prototype, updated 21 December 2026.** Online at <https://fsu-langcomp.github.io/> since 20 December
+**Status: prototype, updated 22 December 2026.** Online at <https://fsu-langcomp.github.io/> since 20 December
 2026 (Tommie's go-ahead, to share with students), from the public repository
 `fsu-langcomp/fsu-langcomp.github.io`; not indexed (`noindex`). The department's address, `langcomp.sc.fsu.edu`,
 waits for Scientific Computing (step 5). The page's note says only "Prototype, updated" and the date.
@@ -108,11 +108,15 @@ A broad church (Tommie, 19 December 2026): the lab is a home for any student who
 computational linguistics with Tommie, on the lab's directions or on a question of their own. The boundary is
 the one on his PhD page: language is the object of study. The first two paragraphs of About are in Tommie's own words (20
 December 2026), with only language errors fixed, so keep them close to his words; the third holds the notes on
-causality and on open questions, moved there from Research at his request. It opens with the openness: the lab is a place at FSU
-for anyone interested in computational linguistics, and the approaches are computational in a broad sense. The
+causality and on open questions, moved there from Research at his request. It opens with the openness: the lab is a place at
+Florida State University (FSU), in Tallahassee, north Florida (the location added on 22 December 2026), for anyone
+interested in computational linguistics, and the approaches are computational in a broad sense. The
 two current focuses follow at once, so that reviewers, journalists, and search engines still see straight away
 what the lab works on, and Research lists the work under each. The openness is also said at the top of Study with us
-and in the descriptions for search and sharing (meta, Open Graph, JSON-LD). Say "a place" or "with
+and in the descriptions for search and sharing (meta, Open Graph, JSON-LD). Study with us also has one sentence
+on FSU's rankings (22 December 2026): it links to FSU's own rankings page and gives no exact number, so that it
+needs no yearly update (when checked that day: Niche No. 12, TIME No. 17, and U.S. News No. 24 among public
+universities). Say "a place" or "with
 Tommie", never that the lab is the place or the home of computational linguistics at FSU: Modern Languages and
 Linguistics runs the master's track. Work outside the two directions enters Research or People once it exists;
 a student's topic is named only with their agreement.
