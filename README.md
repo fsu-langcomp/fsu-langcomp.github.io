@@ -23,7 +23,7 @@ statement depends on it.
 | `assets/share-card.jpg` | The picture shown when the link is shared (Open Graph): the masthead and the address at 1200 × 630, rendered from the page (step 6) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
 | `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's and Alyssa's now (Alyssa's since 21 December 2026), Bryce's and Riley's when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
-| `favicon.svg` | The icon |
+| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the SVG for desktop browsers; the ICO (16, 32, 48 px) and the 180 px PNG for phones and others that do not use SVG icons (23 December 2026) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `CNAME` | The custom domain, `langcomp.sc.fsu.edu`, for GitHub Pages (step 5). Removing it takes the site back to `fsu-langcomp.github.io` and leaves the department's address pointing at nothing |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), confirmed by Tommie on 23 December 2026 (step 7) |
