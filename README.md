@@ -4,11 +4,11 @@ Source of the lab website, served at <https://langcomp.sc.fsu.edu/> from the Git
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: online, updated 23 December 2026; not yet indexed.** Online since 20 December 2026 (Tommie's go-ahead, to share
+**Status: live and indexable, updated 23 December 2026.** Online since 20 December 2026 (Tommie's go-ahead, to share
 with students), from the public repository `fsu-langcomp/fsu-langcomp.github.io`, and at the department's
 address, <https://langcomp.sc.fsu.edu/>, since 23 December 2026 (step 5); `fsu-langcomp.github.io` redirects
-there. Not indexed (`noindex`) until launch (step 3). The prototype note was removed on 23 December 2026
-(Tommie).
+there. The prototype note was removed and the page made indexable (`index, follow`) on 23 December 2026
+(Tommie, step 3). On People, each group is in alphabetical order by surname (Tommie, the same day).
 **Each push publishes**, so push only on Tommie's go-ahead, and only text he has reviewed: the footer's AI
 statement depends on it.
 
@@ -158,8 +158,8 @@ to an audience by name.
 2. Everything tagged `pending` in `index.html` is settled. People: settled on 19 December 2026; keep each person
    under the heading they agreed to (Tommie's planning notes hold the details). The FLAIRS-38 paper
    is listed (Tommie, 20 December 2026); its one-line description was checked against the arXiv abstract.
-3. Change `robots` to `index, follow`. (The `.proto` note went on 23 December 2026, at Tommie's request; no
-   `.pending` tags are left.)
+3. Done 23 December 2026 (Tommie): the `.proto` note removed and `robots` set to `index, follow`; no `.pending`
+   tags are left.
 4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
    hostname.
 5. Done 23 December 2026. Scientific Computing's DNS (Michael, SC IT) has a CNAME from `langcomp.sc.fsu.edu` to
@@ -168,8 +168,8 @@ to an audience by name.
    place). The `CNAME` file here sets the custom domain; GitHub's certificate (Let's Encrypt) came within minutes,
    and Enforce HTTPS is on. Both GitHub addresses, with any path, redirect to `https://langcomp.sc.fsu.edu/`.
    To check: `dig +short CNAME langcomp.sc.fsu.edu` gives `fsu-langcomp.github.io.`; the Pages settings are at
-   `gh api repos/fsu-langcomp/fsu-langcomp.github.io/pages`. Moving to the custom domain was not the launch:
-   the prototype note and `noindex` stay until Tommie decides.
+   `gh api repos/fsu-langcomp/fsu-langcomp.github.io/pages`. Moving to the custom domain was not the launch;
+   that followed later the same day (step 3).
 6. `robots.txt` and `sitemap.xml` are in place (19 December 2026); give the organisation a profile, since the
    page links to it.
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
