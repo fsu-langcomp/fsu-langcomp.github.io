@@ -20,6 +20,7 @@ statement depends on it.
 | `assets/style.css` | The style: Newsreader and Inter, hairlines, one gold accent, light mode only |
 | `assets/waves.js` | The wave lines behind the masthead (decorative; still under reduced motion) |
 | `assets/fit.js` | Fits the title to the width of the column (the page works without it) |
+| `assets/share-card.jpg` | The picture shown when the link is shared (Open Graph): the masthead and the address at 1200 × 630, rendered from the page (step 6) |
 | `assets/fonts/` | The two typefaces, self-hosted, with their licence texts |
 | `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's and Alyssa's now (Alyssa's since 21 December 2026), Bryce's and Riley's when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
 | `favicon.svg` | The icon |
@@ -170,12 +171,23 @@ to an audience by name.
    To check: `dig +short CNAME langcomp.sc.fsu.edu` gives `fsu-langcomp.github.io.`; the Pages settings are at
    `gh api repos/fsu-langcomp/fsu-langcomp.github.io/pages`. Moving to the custom domain was not the launch;
    that followed later the same day (step 3).
-6. `robots.txt` and `sitemap.xml` are in place (19 December 2026); give the organisation a profile, since the
-   page links to it.
+6. `robots.txt` and `sitemap.xml` are in place (19 December 2026). A modest search pass followed on 23 December
+   2026 (Tommie asked for one that does not overdo it): the meta description is the About lead, cut to 140
+   characters to fit a search result; Open Graph gained the site name, the locale, and the share card
+   (`assets/share-card.jpg`, the masthead with the address, rendered with headless Chrome under reduced motion;
+   render it again if the title or the kicker changes); the JSON-LD gained the lab's town. Still open: give the
+   organisation a profile, since the page links to it; optionally, Google Search Console (Tommie's account).
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
    tjuzek.com; awaiting Tommie's confirmation.
-8. Cross-link with tjuzek.com at launch, not before (until then the links would be dead); each push to
-   tjuzek.com needs Tommie's OK. Agreed 19 December 2026 (see "Relation to tjuzek.com"):
+8. Done 23 December 2026, kept minimal at Tommie's request: tjuzek.com links to the lab in the home page's
+   mentoring sentence ("mentoring undergraduate and graduate research in the Language and Computation Lab"),
+   on the PhD page ("In my group (the Language and Computation Lab), language is the object of study"), and in
+   `llms.txt` (the lab's address in the sentence that names the lab); the home page's Person entry lists the
+   lab under `affiliation`, with the `@id` above. The rest of the plan agreed on 19 December 2026 is left for
+   later, each push to tjuzek.com needing Tommie's OK: the link beside FSU Profile, GitHub, and AI Word
+   Explorer; the "Already at FSU?" note and `teaching.html#students` pointing to the lab's Study with us; the
+   PhD page's `mentions`; the CV and the department's pages; and the PhD page's first sentence. The plan as
+   agreed:
    - `phd/index.html`: one linked line, "PhD students join my group, the Language and Computation Lab", for
      instance after "In my group, language is the object of study"; the note "Already at FSU?" points to
      `https://langcomp.sc.fsu.edu/#study` (it now points to `teaching.html#students`); the page's structured
