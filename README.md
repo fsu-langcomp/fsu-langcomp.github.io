@@ -26,7 +26,7 @@ statement depends on it.
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `CNAME` | The custom domain, `langcomp.sc.fsu.edu`, for GitHub Pages (step 5). Removing it takes the site back to `fsu-langcomp.github.io` and leaves the department's address pointing at nothing |
-| `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
+| `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), confirmed by Tommie on 23 December 2026 (step 7) |
 | `robots.txt`, `sitemap.xml` | For search engines, pointing at `langcomp.sc.fsu.edu` |
 
 There is no build step. Edit the HTML and reload.
@@ -161,8 +161,8 @@ to an audience by name.
    is listed (Tommie, 20 December 2026); its one-line description was checked against the arXiv abstract.
 3. Done 23 December 2026 (Tommie): the `.proto` note removed and `robots` set to `index, follow`; no `.pending`
    tags are left.
-4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
-   hostname.
+4. Done 23 December 2026 (Tommie): the title drops "and NLP" and reads "Language and Computation Lab |
+   Computational Linguistics at Florida State University". The page stays in British English.
 5. Done 23 December 2026. Scientific Computing's DNS (Michael, SC IT) has a CNAME from `langcomp.sc.fsu.edu` to
    `fsu-langcomp.github.io.` and the TXT record `_github-pages-challenge-fsu-langcomp.langcomp.sc.fsu.edu` that
    verifies the domain for the `fsu-langcomp` organisation (verified by Tommie the same day; leave the record in
@@ -177,15 +177,17 @@ to an audience by name.
    (`assets/share-card.jpg`, the masthead with the address, rendered with headless Chrome under reduced motion;
    render it again if the title or the kicker changes); the JSON-LD gained the lab's town. Google Search Console:
    added the same day under Tommie's Google account, as a URL-prefix property verified by the HTML tag in the
-   page's head (keep the tag). Still open: give the organisation a profile, since the page links to it.
+   page's head (keep the tag). The organisation's profile followed the same day
+   (Tommie): its name, description, website, and location are set, and a minimal welcome page is in the public
+   repository `fsu-langcomp/.github` (`profile/README.md`); this repository's website field points here.
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
-   tjuzek.com; awaiting Tommie's confirmation.
+   tjuzek.com; confirmed by Tommie on 23 December 2026.
 8. Done 23 December 2026, kept minimal at Tommie's request: tjuzek.com links to the lab in the home page's
    mentoring sentence ("mentoring undergraduate and graduate research in the Language and Computation Lab"),
    on the PhD page ("In my group (the Language and Computation Lab), language is the object of study"), and in
    `llms.txt` (the lab's address in the sentence that names the lab); the home page's Person entry lists the
-   lab under `affiliation`, with the `@id` above. The rest of the plan agreed on 19 December 2026 is left for
-   later, each push to tjuzek.com needing Tommie's OK: the link beside FSU Profile, GitHub, and AI Word
+   lab under `affiliation`, with the `@id` above. The rest of the plan agreed on 19 December 2026 is not needed:
+   linked once is enough (Tommie, the same day). Not done: the link beside FSU Profile, GitHub, and AI Word
    Explorer; the "Already at FSU?" note and `teaching.html#students` pointing to the lab's Study with us; the
    PhD page's `mentions`; the CV and the department's pages; and the PhD page's first sentence. The plan as
    agreed:
@@ -215,7 +217,8 @@ to an audience by name.
     JSON-LD `ImageObject` on the founder travel with it. Her permission covers this site too (Tommie, 20
     December 2026), so the portrait is committed: it is tjuzek.com's 320 px `thomas-juzek-avatar.jpg`, with no
     metadata. `assets/people/` is no longer kept out of git; commit each new photograph only once its person has
-    approved it. Tommie will use the site to ask the others for their photographs. Alyssa's came first
+    approved it. Tommie will use the site to ask the others for their photographs; he
+    wrote to Bryce and Riley by 23 December 2026. Alyssa's came first
     (21 December 2026, through Tommie, with the LinkedIn and GitHub links for the tile): cropped square from the
     1365 × 2048 original to match the framing of Tommie's (the head near the top, the eyes about a third of the way
     down), scaled to 320 px, and saved from its pixels alone. Do the same with each photograph, so that no
@@ -227,11 +230,12 @@ to an audience by name.
     (Pause, Stop, Hide, level A) asks for a way to pause such motion, and is usually read as covering
     decorative motion too. The page already stills the waves for visitors whose system asks for reduced
     motion; whether that alone is enough is debated. The safe fix is a small pause button in the masthead.
-    Open: Tommie's decision (raised 19 December 2026).
+    Decided 23 December 2026 (Tommie): no pause button, since the motion is slow; the page still stills the
+    waves under reduced motion.
 
 ## Licence
 
-Proposed, as on tjuzek.com (see step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
+As on tjuzek.com (confirmed by Tommie on 23 December 2026; step 7): the code under MIT No Attribution (`LICENSE`), the text under CC0 1.0
 (`LICENSE-DATA`). The typefaces are not covered by either: they are under the SIL Open Font License, and their
 licence texts are in `assets/fonts/`. Nor are the photographs in `assets/people/`: they are shown with the
 permission of the people pictured, and their rights stay with them and with the photographers (the footer says
