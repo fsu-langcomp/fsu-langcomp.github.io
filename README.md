@@ -1,13 +1,13 @@
 # Language and Computation Lab: website
 
-Source of the lab website, to be served at <https://langcomp.sc.fsu.edu/> from the GitHub organisation
+Source of the lab website, served at <https://langcomp.sc.fsu.edu/> from the GitHub organisation
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: prototype, updated 22 December 2026.** Online at <https://fsu-langcomp.github.io/> since 20 December
-2026 (Tommie's go-ahead, to share with students), from the public repository
-`fsu-langcomp/fsu-langcomp.github.io`; not indexed (`noindex`). The department's address, `langcomp.sc.fsu.edu`,
-waits for Scientific Computing (step 5). The page's note says only "Prototype, updated" and the date.
+**Status: prototype, updated 22 December 2026.** Online since 20 December 2026 (Tommie's go-ahead, to share
+with students), from the public repository `fsu-langcomp/fsu-langcomp.github.io`, and at the department's
+address, <https://langcomp.sc.fsu.edu/>, since 23 December 2026 (step 5); `fsu-langcomp.github.io` redirects
+there. Not indexed (`noindex`). The page's note says only "Prototype, updated" and the date.
 **Each push publishes**, so push only on Tommie's go-ahead, and only text he has reviewed: the footer's AI
 statement depends on it.
 
@@ -23,6 +23,7 @@ statement depends on it.
 | `assets/people/` | Photographs for People, one per person (`first-last.jpg`): Tommie's and Alyssa's now (Alyssa's since 21 December 2026), Bryce's and Riley's when they come, their tiles showing initials until then (step 10). Not under the site's licences; each committed once its person has approved it |
 | `favicon.svg` | The icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `CNAME` | The custom domain, `langcomp.sc.fsu.edu`, for GitHub Pages (step 5). Removing it takes the site back to `fsu-langcomp.github.io` and leaves the department's address pointing at nothing |
 | `LICENSE`, `LICENSE-DATA` | MIT No Attribution (code) and CC0 1.0 (text), proposed (step 7) |
 | `robots.txt`, `sitemap.xml` | For search engines, pointing at `langcomp.sc.fsu.edu` |
 
@@ -158,10 +159,14 @@ to an audience by name.
 3. Remove the `.proto` note and the `.pending` tags; change `robots` to `index, follow`.
 4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
    hostname.
-5. Confirm the serving mechanism with Scientific Computing (a CNAME to GitHub Pages needs a `CNAME` file here and
-   domain verification in the organisation; a server-side pull needs neither). Add the `CNAME` file only once
-   the DNS record exists: with it in place, `fsu-langcomp.github.io` redirects to the custom domain, so adding
-   it early takes the site offline.
+5. Done 23 December 2026. Scientific Computing's DNS (Michael, SC IT) has a CNAME from `langcomp.sc.fsu.edu` to
+   `fsu-langcomp.github.io.` and the TXT record `_github-pages-challenge-fsu-langcomp.langcomp.sc.fsu.edu` that
+   verifies the domain for the `fsu-langcomp` organisation (verified by Tommie the same day; leave the record in
+   place). The `CNAME` file here sets the custom domain; GitHub's certificate (Let's Encrypt) came within minutes,
+   and Enforce HTTPS is on. Both GitHub addresses, with any path, redirect to `https://langcomp.sc.fsu.edu/`.
+   To check: `dig +short CNAME langcomp.sc.fsu.edu` gives `fsu-langcomp.github.io.`; the Pages settings are at
+   `gh api repos/fsu-langcomp/fsu-langcomp.github.io/pages`. Moving to the custom domain was not the launch:
+   the prototype note and `noindex` stay until Tommie decides.
 6. `robots.txt` and `sitemap.xml` are in place (19 December 2026); give the organisation a profile, since the
    page links to it.
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
