@@ -175,8 +175,9 @@ to an audience by name.
    2026 (Tommie asked for one that does not overdo it): the meta description is the About lead, cut to 140
    characters to fit a search result; Open Graph gained the site name, the locale, and the share card
    (`assets/share-card.jpg`, the masthead with the address, rendered with headless Chrome under reduced motion;
-   render it again if the title or the kicker changes); the JSON-LD gained the lab's town. Still open: give the
-   organisation a profile, since the page links to it; optionally, Google Search Console (Tommie's account).
+   render it again if the title or the kicker changes); the JSON-LD gained the lab's town. Google Search Console:
+   added the same day under Tommie's Google account, as a URL-prefix property verified by the HTML tag in the
+   page's head (keep the tag). Still open: give the organisation a profile, since the page links to it.
 7. Licence: `LICENSE` (MIT-0, code) and `LICENSE-DATA` (CC0, text) added on 19 December 2026, matching
    tjuzek.com; awaiting Tommie's confirmation.
 8. Done 23 December 2026, kept minimal at Tommie's request: tjuzek.com links to the lab in the home page's
