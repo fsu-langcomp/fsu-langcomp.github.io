@@ -98,13 +98,6 @@ i, em { font-style: italic; }
   container-type: inline-size;   /* lets the title size itself from the column's width */
 }
 
-.proto {
-  font-family: var(--sans); font-size: 0.78125rem; line-height: 1.5; color: var(--ink-2);
-  border: 1px dashed var(--gold-line); border-radius: 8px; padding: 0.5625rem 0.75rem; margin: 0 0 1.375rem;
-  background: rgba(251, 249, 244, 0.85);
-  width: fit-content; max-width: 100%;  /* one short line since 20 December 2026: the box fits it */
-}
-.proto strong { font-weight: 600; color: var(--ink); }
 .pending {
   font-family: var(--sans); font-size: 0.65625rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--gold); border: 1px dashed var(--gold-line); border-radius: 3px; padding: 1px 5px; margin-left: 6px; white-space: nowrap;
@@ -253,7 +246,7 @@ footer p { margin: 0 0 0.625rem; }
 }
 
 @media print {
-  .waves, .topnav, .skip, .proto { display: none; }
+  .waves, .topnav, .skip { display: none; }
   html { font-size: 100%; }
   body { background: #fff; font-size: 11pt; }
   h1 { font-size: 30pt !important; white-space: normal; }

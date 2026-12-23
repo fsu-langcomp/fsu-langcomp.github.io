@@ -4,10 +4,11 @@ Source of the lab website, served at <https://langcomp.sc.fsu.edu/> from the Git
 [`fsu-langcomp`](https://github.com/fsu-langcomp). The lab is in the Department of Scientific Computing at
 Florida State University and is led by Thomas Stephan (Tommie) Juzek.
 
-**Status: prototype, updated 22 December 2026.** Online since 20 December 2026 (Tommie's go-ahead, to share
+**Status: online, updated 23 December 2026; not yet indexed.** Online since 20 December 2026 (Tommie's go-ahead, to share
 with students), from the public repository `fsu-langcomp/fsu-langcomp.github.io`, and at the department's
 address, <https://langcomp.sc.fsu.edu/>, since 23 December 2026 (step 5); `fsu-langcomp.github.io` redirects
-there. Not indexed (`noindex`). The page's note says only "Prototype, updated" and the date.
+there. Not indexed (`noindex`) until launch (step 3). The prototype note was removed on 23 December 2026
+(Tommie).
 **Each push publishes**, so push only on Tommie's go-ahead, and only text he has reviewed: the footer's AI
 statement depends on it.
 
@@ -61,7 +62,8 @@ subtitle legible where lines cross them; the kicker reads Florida State Universi
 not know the department), a notch larger and in gold; the tagline became "Computational linguistics at Florida
 State University" and the "led by" byline was dropped, as Tommie now appears as PI under People; section
 headings are larger (then larger again the same day: 1rem on phones, 1.1875rem from 900 px, in the darker grey); People is two groups of tiles, Members and "Former members, collaborators, and
-friends", and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
+friends" (since 23 December 2026 "Collaborators and friends", Tommie: Bryce and Riley agreed to be collaborators
+or friends of the lab, not members or former members), and every tile names the person's role. Checked at 390, 768, 1024, 1366, 1440, and 1920 px.
 
 Photographs, later the same day (Tommie: most lab sites show them, and everyone is keen): one per person. This
 replaces the earlier plan of no photographs at launch. The model is the GUCL people page
@@ -156,7 +158,8 @@ to an audience by name.
 2. Everything tagged `pending` in `index.html` is settled. People: settled on 19 December 2026; keep each person
    under the heading they agreed to (Tommie's planning notes hold the details). The FLAIRS-38 paper
    is listed (Tommie, 20 December 2026); its one-line description was checked against the arXiv abstract.
-3. Remove the `.proto` note and the `.pending` tags; change `robots` to `index, follow`.
+3. Change `robots` to `index, follow`. (The `.proto` note went on 23 December 2026, at Tommie's request; no
+   `.pending` tags are left.)
 4. Decide whether the title keeps "and NLP", and whether the page stays in British English on a department
    hostname.
 5. Done 23 December 2026. Scientific Computing's DNS (Michael, SC IT) has a CNAME from `langcomp.sc.fsu.edu` to
